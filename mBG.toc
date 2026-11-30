@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: mBG
+## Notes: Left-click group members on the battlefield map to whisper them or open a set battleground message to them. Personal.
+## Author: miyanko
+## Version: @project-version@
+## IconTexture: 525915
+## Category: PvP
+
+mBG.lua
