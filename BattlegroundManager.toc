@@ -1,0 +1,14 @@
+## Interface: 16001
+## Title: Battleground Manager
+## Notes: Whisper teammates from the battlefield map or a bar, target enemy healers with one click and see the time left to enter a battleground.
+## Author: miyanko
+## Version: @project-version@
+## IconTexture: 525915
+## Category: PvP
+## SavedVariables: BattlegroundManagerDB
+
+Core.lua
+Map.lua
+Mates.lua
+Enemies.lua
+Queue.lua

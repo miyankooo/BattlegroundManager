@@ -1,4 +1,4 @@
-package-as: mBG
+package-as: BattlegroundManager
 
 manual-changelog:
   filename: CHANGELOG.md
@@ -6,3 +6,4 @@ manual-changelog:
 
 ignore:
   - release-please-config.json
+  - tests

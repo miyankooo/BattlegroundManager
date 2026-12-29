@@ -1,9 +1,0 @@
-## Interface: 16001
-## Title: mBG
-## Notes: Left-click a group member's dot on the battlefield map to whisper them. Personal.
-## Author: miyanko
-## Version: @project-version@
-## IconTexture: 525915
-## Category: PvP
-
-mBG.lua
